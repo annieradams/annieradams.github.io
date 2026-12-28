@@ -83,17 +83,17 @@ Our recommendations emerge from this collective mix of experience and perspectiv
 
 In fall 2025, R-Ladies Santa Barbara brought together participants for a [facilitated discussion](https://www.meetup.com/rladies-santa-barbara/events/311739680/?eventOrigin=group_upcoming_events){target="_blank"} on how to #stayrelevant. We began our meeting by outlining our motivation for the discussion, and then divided the 16 participants (including R-Ladies Santa Barbara co-organizers) into three \~equal-sized groups. Each group was assigned one of the following topics to discuss:
 
--   Topic 1: Updating R and RStudio
--   Topic 2: Updating packages and functions
--   Topic 3: Transitioning to new tools (e.g. RStudio \> Positron, R Markdown \> Quarto)
+- Topic 1: Updating R and RStudio
+- Topic 2: Updating packages and functions
+- Topic 3: Transitioning to new tools (e.g. RStudio \> Positron, R Markdown \> Quarto)
 
 Groups were provided the following minimal guidance ahead of discussion:
 
--   No single “right” answer
--   We aim to provide suggestions, rather than a prescriptive approach
--   Consider your thoughts on:
-    -   When something is critical vs. not?
-    -   How do you weigh risks / tradeoffs before making a change (to code, tools, etc)
+- No single “right” answer
+- We aim to provide suggestions, rather than a prescriptive approach
+- Consider your thoughts on:
+  - When something is critical vs. not?
+  - How do you weigh risks / tradeoffs before making a change (to code, tools, etc)
 
 The topics rotated every 7 minutes so that each group had the opportunity to discuss all three topics. We worked in a collaborative Google Doc, where participants jotted down thoughts for each topic, added “+”s to ideas that resonated, and contributed new insights. Once all rotations were complete, each group used ChatGPT to generate a summary of their original topic and share it back with the collective group.
 
@@ -163,17 +163,17 @@ Finally, consider adoption within your own field and communities. Are peers or t
 
 It’s impossible to stay up to date on every new package, shortcut, tip, or trick in the R ecosystem. But you can create your own little sphere of updates by compiling a small set of resources that you check \~weekly (okay, maybe monthly, or whatever cadence works for you). Here are some of R-Ladies SB’s favorite learning resources that you might want to consider adding to your mix:
 
--   [R weekly](https://rweekly.org/){target="_blank"} is an online resource and podcast that compiles weekly updates from across the R community, including R news, blog posts, tutorials, and package updates. It’s like having someone do all the browsing for you!
+- [R weekly](https://rweekly.org/){target="_blank"} is an online resource and podcast that compiles weekly updates from across the R community, including R news, blog posts, tutorials, and package updates. It’s like having someone do all the browsing for you!
 
--   [R for the Rest of Us](https://rfortherestofus.com/){target="_blank"} offers both free and paid R courses that focus on making R accessible to non-programmers. They also host a podcast, blog and weekly newsletter and weekly newsletter with tons of helpful R updates, tutorials, and tips for both new and proficient R programmers!
+- [R for the Rest of Us](https://rfortherestofus.com/){target="_blank"} offers both free and paid R courses that focus on making R accessible to non-programmers. They also host a podcast, blog and weekly newsletter and weekly newsletter with tons of helpful R updates, tutorials, and tips for both new and proficient R programmers!
 
--   Social media platforms like [LinkedIn](https://www.linkedin.com/search/results/all/?keywords=%23rstats&origin=GLOBAL_SEARCH_HEADER){target="_blank"} and [Bluesky](https://bsky.app/search?q=%23rstats){target="_blank"} can be extremely valuable for keeping a pulse on the community. Use the #rstats hashtag to find and contribute to the R conversation!
+- Social media platforms like [LinkedIn](https://www.linkedin.com/search/results/all/?keywords=%23rstats&origin=GLOBAL_SEARCH_HEADER){target="_blank"} and [Bluesky](https://bsky.app/search?q=%23rstats){target="_blank"} can be extremely valuable for keeping a pulse on the community. Use the #rstats hashtag to find and contribute to the R conversation!
 
--   Conferences like [Posit::conf](https://posit.co/conference/){target="_blank"} offer deep dives into the newest developments. **Pro tip:** you can join remotely for free if you are a student, in academia, or can’t afford the remote registration cost!
+- Conferences like [Posit::conf](https://posit.co/conference/){target="_blank"} offer deep dives into the newest developments. **Pro tip:** you can join remotely for free if you are a student, in academia, or can’t afford the remote registration cost!
 
--   For building strong fundamentals, books and long form resources are irreplaceable! They provide a great foundation that helps you understand the “why” behind R’s design and gives you a conceptual framework to adapt as the language evolves. Some of our favorites include [R for Data Science (2e)](https://r4ds.hadley.nz/){target="_blank"} as well as topic-specific books like [Analyzing US Census Data](https://walker-data.com/census-r/index.html){target="_blank"} and [Text Mining with R](https://www.tidytextmining.com/){target="_blank"}.
+- For building strong fundamentals, books and long form resources are irreplaceable! They provide a great foundation that helps you understand the “why” behind R’s design and gives you a conceptual framework to adapt as the language evolves. Some of our favorites include [R for Data Science (2e)](https://r4ds.hadley.nz/){target="_blank"} as well as topic-specific books like [Analyzing US Census Data](https://walker-data.com/census-r/index.html){target="_blank"} and [Text Mining with R](https://www.tidytextmining.com/){target="_blank"}.
 
--   Don’t underestimate the power of reading your colleague’s code or joining co-learning groups!
+- Don’t underestimate the power of reading your colleague’s code or joining co-learning groups!
 
 ::: dark-green-bg
 **TRY THIS:** Leverage existing information streams that you already enjoy! For example, you don’t need to join Bluesky if an email newsletter is more aligned with your current practices.
@@ -199,22 +199,22 @@ This blog post was written and edited by members of R-Ladies Santa Barbara. Gene
 
 ## Authors & Contributors
 
--   [Danielle Ferraro](https://bsky.app/profile/dferraro.bsky.social){target="\"_blank"}<sup>\*+</sup>
--   Colleen McCamy<sup>\*+</sup>
--   [Samantha Shanny-Csik](https://samanthacsik.github.io/){target="\"_blank"}<sup>\*+</sup>
--   Camila Vargas Poulsen<sup>\*+</sup>
--   Annie Adams<sup>+</sup>
--   Elise Gonzales<sup>+</sup>
--   [Olivia Ross](https://bsky.app/profile/olross.bsky.social){target="\"_blank"}<sup>+</sup>
--   An Bui
--   Carly Caswell
--   Kristina Fauss
--   Flora Hamilton
--   [Rachel King](https://www.linkedin.com/in/kingra00/){target="_blank"}
--   Kat Le
--   Tracy Lyon
--   Mary Megrant
--   Ryan Munnikhuis
+- [Danielle Ferraro](https://bsky.app/profile/dferraro.bsky.social){target="\"_blank"}<sup>\*+</sup>
+- Colleen McCamy<sup>\*+</sup>
+- [Samantha Shanny-Csik](https://samanthacsik.github.io/){target="\"_blank"}<sup>\*+</sup>
+- Camila Vargas Poulsen<sup>\*+</sup>
+- Annie Adams<sup>+</sup>
+- Elise Gonzales<sup>+</sup>
+- [Olivia Ross](https://bsky.app/profile/olross.bsky.social){target="\"_blank"}<sup>+</sup>
+- An Bui
+- Carly Caswell
+- Kristina Fauss
+- Flora Hamilton
+- [Rachel King](https://www.linkedin.com/in/kingra00/){target="_blank"}
+- Kat Le
+- Tracy Lyon
+- Mary Megrant
+- Ryan Munnikhuis
 
 ::: {.small-text .center-text}
 <sup>\*</sup>denotes the R-Ladies Santa Barbara co-organizing team, <sup>+</sup>indicates contributors to the writing and editing of this blog post. All others participated in the R-Ladies Santa Barbara Meetup discussion that inspired the content of this post.

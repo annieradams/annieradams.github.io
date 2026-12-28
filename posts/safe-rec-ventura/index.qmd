@@ -1,0 +1,52 @@
+---
+title: "Safe Rec Ventura"
+description: |
+  How we built a data-driven advocacy platform to make Ventura's streets safer for cyclists and pedestrians
+author:
+  - name: Annie Adams
+date: 2026-08-11
+categories: [Community, Web Development, Advocacy]
+image: images/ghostbikes.JPG
+---
+
+## Why This Organization Exists
+
+On June 11, 2026, I went for what I thought would be like any of the many other sunset bike rides I went on with my friends, Kellie Standish and Colby Tucker. We were about 7 miles into our ride along PCH, in the bike lane, when a drunk driver hit us from behind. I was the only one to survive the accident.
+
+In an attempt to bring a small amount of justice to Kellie and Colby, and so that nobody else ever has to bear witness to what I did on June 11^th^, I co-founded [Safe Rec Ventura](https://safe-rec-ventura.github.io/) with two of my friends. Safe Rec Ventura is a grassroots advocacy organization working to build better bike and pedestrian infrastructure in Ventura, California.
+
+While the responsibility of Kellie and Colby's deaths solely belongs driver who hit us, Ventura County has a recurring bike and pedestrian crash problem, indicating that there is also an infrastructure issue. There have been over 5,000 recorded bike and pedestrian crashes since 2015. That is roughly three crashes every single day. These aren't abstract statistics. They're neighbors, parents, kids, and friends. They're Kellie and Colby. Many of these crashes happen in the same spots, on the same corridors, year after year. The data exists. The pattern is clear. What was missing was a way to surface it, and a way to get residents and decision-makers in the same conversation.
+
+![A smiling Kellie after one of our many bike rides together to a bench at Harmon Canyon. Featuring her mountain bike (Lola) and my mountain bike (Irene).](images/kellie.png){width="375"}
+
+## What We Do
+
+The Safe Rec Ventura approach rests on three pillars:
+
+**Data-Driven Advocacy** — We map crash records from the California Highway Patrol, covering more than 5,039 incidents between January 2015 and June 2026. That includes 2,782+ bicycle crashes and 2,298+ pedestrian crashes. Putting this data on a map makes high-risk corridors impossible to ignore.
+
+**Community Voice** — Official records don't capture everything. The numbers reported are a minimum. In fact, our crash on June 11^th^ wasn't even reported to the SWITRS Database. Since there are clear data gaps, we collect stories and observations from residents — the near-misses, the routes people avoid, the intersections that feel dangerous even when they haven't made the news yet.
+
+**Policy Change** — Data and stories only matter if they reach the right people. We connect residents directly with local decision-makers at the City of Ventura, Ventura County, and Caltrans, making it easier to take action.
+
+## Protect PCH
+
+Our current campaign, [**Protect PCH**](https://safe-rec-ventura.github.io/protect-pch.html), was launched to honor Kellie, Colby, and every other victim of tragedies along Pacific Coast Highway. This focuses on a stretch of road that runs past Solimar Beach, Faria Beach, Rincon, and Emma Wood State Beach, and has seen far too many crashes. We're calling on Ventura County and Caltrans to accelerate safety improvements, conduct expedited studies, and build protected northbound infrastructure along this corridor.
+
+The campaign gives community members a direct line to officials through our [**Email Decision Maker**](https://safe-rec-ventura.github.io/take-action.html) tool, lowering the barrier to civic engagement so that anyone (not just those with time to attend public meetings) can make their voice heard.
+
+## Building the Website
+
+I built and designed the Safe Rec Ventura website to serve as both an information hub and an action platform. Every decision about how to present the data was a deliberate one. The goal was to build something a parent, a senior, or a first-time advocate could pick up and use immediately.
+
+The feature I'm most proud of on this website is the **Email Decision Maker** option. As a grassroots organization, we couldn't afford the paid services that typically power these kinds of civic engagement tools. So I built the whole thing from scratch. The tool generates a pre-written email addressed to the appropriate decision makers. Rather than a one-size-fits-all template, I coded the option for three distinct versions depending on who is sending it: a local Ventura resident, a non-local visitor to the area, or a local business. Each version speaks to what that person specifically has at stake, making the outreach more personal and more persuasive. One click, and the email is ready to send.
+
+While checking out the [Email Decision Maker](https://safe-rec-ventura.github.io/take-action.html) page, it would mean so much to us if you could send an email yourself.
+
+## Why This Work Matters
+
+Infrastructure is policy made permanent. A protected bike lane or a crosswalk signal has the ability to chang how people move through their city. When the data shows the same corridor failing residents over and over, it's not bad luck. It's a solvable problem.
+
+We built Safe Rec Ventura so that Kellie's and Colby's deaths are not just a tragedy, rather a reason to enact change. So that the data that might have predicted what happened to us, the data that maps every crash on every corridor, actually reaches someone who can act on it.
+
+If you live in Ventura or care about street safety, [explore the crash map](https://safe-rec-ventura.github.io/map.html), share your story, or [send an email to your decision-makers](https://safe-rec-ventura.github.io/take-action.html). Every voice helps. For Kellie and Colby.
