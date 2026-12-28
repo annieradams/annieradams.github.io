@@ -1,0 +1,164 @@
+---
+title: "Teaching"
+subtitle: "Courses I have had the privilege of teaching"
+---
+
+::::::::::::::::::::::::::::::::::::::::: panel-tabset
+## {{< fa graduation-cap >}} Master of Environmental Data Science
+
+::::::::::::::::::::::::::: course-grid
+:::::: course-card
+::: course-number
+EDS 223
+:::
+
+::: course-title
+Geospatial Analysis & Remote Sensing
+:::
+
+::: course-term
+Fall 2025 & 2026 · Instructor
+:::
+
+::: course-link
+[{{< fa arrow-up-right-from-square >}} Course Website](https://eds-223-geospatial.github.io/){target="_blank"}
+:::
+::::::
+
+:::::: course-card
+::: course-number
+EDS 213
+:::
+
+::: course-title
+Databases & Data Management
+:::
+
+::: course-term
+Spring 2025 & 2026 · Co-Instructor<br>Winter 2027 · Instructor
+:::
+
+::: course-link
+[{{< fa arrow-up-right-from-square >}} Course Website](https://github.com/EDS-213-Databases/EDS-213-Databases.github.io){target="_blank"}
+:::
+::::::
+
+:::::: course-card
+::: course-number
+EDS 240
+:::
+
+::: course-title
+Data Visualization & Communication
+:::
+
+::: course-term
+Winter 2025 & 2026 · Co-Instructor<br>Winter 2027 · Instructor
+:::
+
+::: course-link
+[{{< fa arrow-up-right-from-square >}} Course Website](https://eds-240-data-viz.github.io/){target="_blank"}
+:::
+::::::
+
+:::::: course-card
+::: course-number
+EDS 220
+:::
+
+::: course-title
+Working with Environmental Data
+:::
+
+::: course-term
+Fall 2024 & 2025 · Co-Instructor
+:::
+::::::
+
+:::::: course-card
+::: course-number
+EDS 232
+:::
+
+::: course-title
+Machine Learning in Environmental Science
+:::
+
+::: course-term
+Spring 2025 & 2026 · Co-Instructor
+:::
+::::::
+
+:::::: course-card
+::: course-number
+EDS 241
+:::
+
+::: course-title
+Environmental Policy Evaluation
+:::
+
+::: course-term
+Spring 2025 & 2026 · Co-Instructor
+:::
+::::::
+:::::::::::::::::::::::::::
+
+## {{< fa chart-simple >}} Undergraduate Statistics
+
+::::::::::::::: course-grid
+:::::: course-card
+::: course-number
+PSTAT 5A
+:::
+
+::: course-title
+Understanding Data
+:::
+
+::: course-term
+Summer Session B 2025 · Instructor
+:::
+
+::: course-link
+[{{< fa arrow-up-right-from-square >}} Course Website](https://annieradams.github.io/pstat5a.github.io/){target="_blank"}
+:::
+::::::
+
+:::::: course-card
+::: course-number
+PSTAT 126
+:::
+
+::: course-title
+Regression Analysis
+:::
+
+::: course-term
+Fall 2026 · Instructor
+:::
+
+::: course-link
+[{{< fa arrow-up-right-from-square >}} Course Website](https://pstat-126.github.io/){target="_blank"}
+:::
+::::::
+
+:::::: course-card
+::: course-number
+PSTAT 100
+:::
+
+::: course-title
+Data Science Concepts and Analysis
+:::
+
+::: course-term
+Winter 2027 · Instructor
+:::
+
+::: course-link
+[{{< fa arrow-up-right-from-square >}} Course Website](https://pstat-100.github.io/){target="_blank"}
+:::
+::::::
+:::::::::::::::
+:::::::::::::::::::::::::::::::::::::::::

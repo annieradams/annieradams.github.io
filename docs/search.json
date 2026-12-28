@@ -11,7 +11,7 @@
     "href": "index.html",
     "title": "Annie Adams",
     "section": "",
-    "text": "Hi there! Welcome to my website!\nMy name is Annie Adams. I’m a lecturer in the Master of Environmental Data Science program at the Bren School of Environmental Science & Management at UC Santa Barbara. I develop and teach coursework at the intersection of environmental science and computational methods, helping shape the next generation of data scientists to tackle real-world environmental challenges. Outside the classroom, you can usually find me hiking, cycling, mountain biking, or reading a good memoir in a hammock.The landscapes in all these hobbies remind me why this work matters."
+    "text": "Hi there! Welcome to my website!\nMy name is Annie Adams. I’m a lecturer in the Master of Environmental Data Science program at the Bren School of Environmental Science & Management and the Department of Statistics and Applied Probability at UC Santa Barbara. I develop and teach coursework at the intersection of environmental science and computational methods, helping shape the next generation of data scientists to tackle real-world environmental challenges. Outside the classroom, you can usually find me hiking, cycling, mountain biking, or reading a good memoir in a hammock. The landscapes in all these hobbies remind me why this work matters."
   },
   {
     "objectID": "posts/capstone-project-post/index.html",
@@ -222,5 +222,12 @@
     "title": "Safe Rec Ventura",
     "section": "Why This Work Matters",
     "text": "Why This Work Matters\nInfrastructure is policy made permanent. A protected bike lane or a crosswalk signal has the ability to chang how people move through their city. When the data shows the same corridor failing residents over and over, it’s not bad luck. It’s a solvable problem.\nWe built Safe Rec Ventura so that Kellie’s and Colby’s deaths are not just a tragedy, rather a reason to enact change. So that the data that might have predicted what happened to us, the data that maps every crash on every corridor, actually reaches someone who can act on it.\nIf you live in Ventura or care about street safety, explore the crash map, share your story, or send an email to your decision-makers. Every voice helps. For Kellie and Colby."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Master of Environmental Data Science Undergraduate Statistics\n\n\n\n\n\nEDS 223\n\n\nGeospatial Analysis & Remote Sensing\n\n\nFall 2025 & 2026 · Instructor\n\n\n Course Website\n\n\n\n\nEDS 213\n\n\nDatabases & Data Management\n\n\nSpring 2025 & 2026 · Co-InstructorWinter 2027 · Instructor\n\n\n Course Website\n\n\n\n\nEDS 240\n\n\nData Visualization & Communication\n\n\nWinter 2025 & 2026 · Co-InstructorWinter 2027 · Instructor\n\n\n Course Website\n\n\n\n\nEDS 220\n\n\nWorking with Environmental Data\n\n\nFall 2024 & 2025 · Co-Instructor\n\n\n\n\nEDS 232\n\n\nMachine Learning in Environmental Science\n\n\nSpring 2025 & 2026 · Co-Instructor\n\n\n\n\nEDS 241\n\n\nEnvironmental Policy Evaluation\n\n\nSpring 2025 & 2026 · Co-Instructor\n\n\n\n\n\n\n\n\nPSTAT 5A\n\n\nUnderstanding Data\n\n\nSummer Session B 2025 · Instructor\n\n\n Course Website\n\n\n\n\nPSTAT 126\n\n\nRegression Analysis\n\n\nFall 2026 · Instructor\n\n\n Course Website\n\n\n\n\nPSTAT 100\n\n\nData Science Concepts and Analysis\n\n\nWinter 2027 · Instructor\n\n\n Course Website"
   }
 ]

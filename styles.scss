@@ -288,3 +288,68 @@ div.sourceCode, pre {
 // ── Utility ───────────────────────────────────────────────────────────────────
 
 .custom-montserrat-text { font-family: $font-family-montserrat; }
+
+
+// ── Teaching page ─────────────────────────────────────────────────────────────
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+.course-card {
+  background: $warm-white;
+  border: 1px solid $light-earth;
+  border-left: 4px solid $terracotta;
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+
+  &:hover {
+    box-shadow: 0 6px 22px rgba($espresso, 0.1);
+    transform: translateY(-2px);
+  }
+
+  .course-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: $terracotta;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.3rem;
+  }
+
+  .course-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.98rem;
+    color: $bark;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+  }
+
+  .course-term {
+    font-size: 0.82rem;
+    color: $mid-earth;
+  }
+
+  .course-link {
+    margin-top: 0.75rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid $light-earth;
+
+    a {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: $terracotta;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-decoration: none;
+      &:hover { color: $clay; text-decoration: none; }
+    }
+  }
+}
