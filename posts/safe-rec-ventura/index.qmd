@@ -1,7 +1,7 @@
 ---
 title: "Safe Rec Ventura"
 description: |
-  How we built a data-driven advocacy platform to make Ventura's streets safer for cyclists and pedestrians
+  Turning tragedy into data-driven advocacy for safer streets in Ventura
 author:
   - name: Annie Adams
 date: 2026-08-11
@@ -47,6 +47,6 @@ While checking out the [Email Decision Maker](https://safe-rec-ventura.github.io
 
 Infrastructure is policy made permanent. A protected bike lane or a crosswalk signal has the ability to chang how people move through their city. When the data shows the same corridor failing residents over and over, it's not bad luck. It's a solvable problem.
 
-We built Safe Rec Ventura so that Kellie's and Colby's deaths are not just a tragedy, rather a reason to enact change. So that the data that might have predicted what happened to us, the data that maps every crash on every corridor, actually reaches someone who can act on it.
+We built Safe Rec Ventura so to prevent any more tragedies like this one taking place on our beautiful coast that we recreate along. With it we hope that the data that might have predicted what happened to us, the data that maps every crash on every corridor, actually reaches someone who can act on it.
 
 If you live in Ventura or care about street safety, [explore the crash map](https://safe-rec-ventura.github.io/map.html), share your story, or [send an email to your decision-makers](https://safe-rec-ventura.github.io/take-action.html). Every voice helps. For Kellie and Colby.

@@ -3,11 +3,11 @@ title: "Teaching"
 subtitle: "Courses I have had the privilege of teaching"
 ---
 
-::::::::::::::::::::::::::::::::::::::::: panel-tabset
+:::::::::::::::::::::::::::::::::::::::::::::: panel-tabset
 ## {{< fa graduation-cap >}} Master of Environmental Data Science
 
-::::::::::::::::::::::::::: course-grid
-:::::: course-card
+::::::::::::::::::::::::::::: course-grid
+::::::: course-card
 ::: course-number
 EDS 223
 :::
@@ -23,9 +23,9 @@ Fall 2025 & 2026 · Instructor
 ::: course-link
 [{{< fa arrow-up-right-from-square >}} Course Website](https://eds-223-geospatial.github.io/){target="_blank"}
 :::
-::::::
+:::::::
 
-:::::: course-card
+::::::: course-card
 ::: course-number
 EDS 213
 :::
@@ -39,11 +39,11 @@ Spring 2025 & 2026 · Co-Instructor<br>Winter 2027 · Instructor
 :::
 
 ::: course-link
-[{{< fa arrow-up-right-from-square >}} Course Website](https://github.com/EDS-213-Databases/EDS-213-Databases.github.io){target="_blank"}
+[{{< fa arrow-up-right-from-square >}} Course Website](https://eds-213-databases.github.io/){target="_blank"}
 :::
-::::::
+:::::::
 
-:::::: course-card
+::::::: course-card
 ::: course-number
 EDS 240
 :::
@@ -59,9 +59,9 @@ Winter 2025 & 2026 · Co-Instructor<br>Winter 2027 · Instructor
 ::: course-link
 [{{< fa arrow-up-right-from-square >}} Course Website](https://eds-240-data-viz.github.io/){target="_blank"}
 :::
-::::::
+:::::::
 
-:::::: course-card
+::::::: course-card
 ::: course-number
 EDS 220
 :::
@@ -73,9 +73,9 @@ Working with Environmental Data
 ::: course-term
 Fall 2024 & 2025 · Co-Instructor
 :::
-::::::
+:::::::
 
-:::::: course-card
+::::::: course-card
 ::: course-number
 EDS 232
 :::
@@ -87,9 +87,9 @@ Machine Learning in Environmental Science
 ::: course-term
 Spring 2025 & 2026 · Co-Instructor
 :::
-::::::
+:::::::
 
-:::::: course-card
+::::::: course-card
 ::: course-number
 EDS 241
 :::
@@ -101,13 +101,13 @@ Environmental Policy Evaluation
 ::: course-term
 Spring 2025 & 2026 · Co-Instructor
 :::
-::::::
-:::::::::::::::::::::::::::
+:::::::
+:::::::::::::::::::::::::::::
 
 ## {{< fa chart-simple >}} Undergraduate Statistics
 
-::::::::::::::: course-grid
-:::::: course-card
+:::::::::::::::::: course-grid
+::::::: course-card
 ::: course-number
 PSTAT 5A
 :::
@@ -123,9 +123,9 @@ Summer Session B 2025 · Instructor
 ::: course-link
 [{{< fa arrow-up-right-from-square >}} Course Website](https://annieradams.github.io/pstat5a.github.io/){target="_blank"}
 :::
-::::::
+:::::::
 
-:::::: course-card
+::::::: course-card
 ::: course-number
 PSTAT 126
 :::
@@ -141,9 +141,9 @@ Fall 2026 · Instructor
 ::: course-link
 [{{< fa arrow-up-right-from-square >}} Course Website](https://pstat-126.github.io/){target="_blank"}
 :::
-::::::
+:::::::
 
-:::::: course-card
+::::::: course-card
 ::: course-number
 PSTAT 100
 :::
@@ -159,6 +159,6 @@ Winter 2027 · Instructor
 ::: course-link
 [{{< fa arrow-up-right-from-square >}} Course Website](https://pstat-100.github.io/){target="_blank"}
 :::
-::::::
-:::::::::::::::
-:::::::::::::::::::::::::::::::::::::::::
+:::::::
+::::::::::::::::::
+::::::::::::::::::::::::::::::::::::::::::::::

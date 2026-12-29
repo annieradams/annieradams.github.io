@@ -1,6 +1,7 @@
 ---
 title: "Seattle Bike Trends"
-author: 
+description: "Visualizing how temperature and time of year shape bike usage across Seattle."
+author:
   - name: Annie Adams 
   - url: https://annieradams.github.io/
   - affiliation: MEDS

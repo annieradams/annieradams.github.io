@@ -14,7 +14,7 @@ website:
     right:
       - href: index.qmd
         text: Home
-      - about.qmd
+      #- about.qmd
       - teaching.qmd
       - posts.qmd
       - href: resume/Annie_Adams_CV.pdf
